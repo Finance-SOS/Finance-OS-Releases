@@ -4,17 +4,9 @@
   <p><strong>Hub oficial de distribuição do aplicativo Android (.apk), verificação de integridade SHA-256, roadmap público e canal de feedback do <a href="https://www.osfinance.com.br/">Finance OS</a>.</strong></p>
 
   <p>
-    <a href="https://github.com/Finance-SOS/Finance-OS-Releases/releases/latest">
-      <img src="https://img.shields.io/github/v/release/Finance-SOS/Finance-OS-Releases?style=for-the-badge&logo=android&logoColor=white&label=Última_Versão_Android&color=156773&labelColor=0D262E" alt="Última versão Android" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/Finance-SOS/Finance-OS-Releases/releases">
-      <img src="https://img.shields.io/github/downloads/Finance-SOS/Finance-OS-Releases/total?style=for-the-badge&logo=github&logoColor=white&label=Downloads&color=059669&labelColor=0D262E" alt="Total de downloads" />
-    </a>
-    &nbsp;
-    <a href="https://www.osfinance.com.br/">
-      <img src="https://img.shields.io/badge/Acessar_Web-osfinance.com.br-22A3A6?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0D262E" alt="Acessar Finance OS Web" />
-    </a>
+    <a href="https://github.com/Finance-SOS/Finance-OS-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/Finance-SOS/Finance-OS-Releases?style=for-the-badge&logo=android&logoColor=white&label=Android%20APK&color=156773&labelColor=0D262E" alt="Última versão Android" /></a>
+    <a href="https://github.com/Finance-SOS/Finance-OS-Releases/releases"><img src="https://img.shields.io/github/downloads/Finance-SOS/Finance-OS-Releases/total?style=for-the-badge&logo=github&logoColor=white&label=Downloads&color=059669&labelColor=0D262E" alt="Total de downloads" /></a>
+    <a href="https://www.osfinance.com.br/"><img src="https://img.shields.io/badge/Acessar_Web-osfinance.com.br-22A3A6?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0D262E" alt="Acessar Finance OS Web" /></a>
   </p>
 </div>
 
