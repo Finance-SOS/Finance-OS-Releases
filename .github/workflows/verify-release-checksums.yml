@@ -1,0 +1,31 @@
+name: Verify Release Checksums
+
+on:
+  release:
+    types: [published, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-sha256:
+    name: Validate APK SHA-256 Checksums
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download release assets and verify SHA256SUMS.txt
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG_NAME: ${{ github.event.release.tag_name }}
+        run: |
+          mkdir -p /tmp/release-verify
+          cd /tmp/release-verify
+          gh release download "$TAG_NAME" --repo "${{ github.repository }}" --pattern "*.apk" --pattern "SHA256SUMS.txt" || true
+
+          if [ ! -f SHA256SUMS.txt ]; then
+            echo "ℹ️ Nenhum SHA256SUMS.txt anexado ainda (release recém-criada aguardando anexo do APK)."
+            exit 0
+          fi
+
+          echo "🔐 Validando integridade dos arquivos anexados..."
+          sha256sum -c --ignore-missing SHA256SUMS.txt
+          echo "✅ Integridade SHA-256 validada com sucesso!"
